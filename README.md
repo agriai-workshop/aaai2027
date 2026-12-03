@@ -1,5 +1,6 @@
 
-## AgriAI 2025 website
+## AgriAI 2027 website
 
-First International Workshop on AI in Agriculture (AgriAI)
+Second International Workshop on AI in Agriculture (Agri AI) at AAAI 2027
+https://agriai-workshop.github.io/aaai2027/
 
